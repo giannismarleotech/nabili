@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://nabili-air.swoonyspark258.chatgpt.site/sitemap.xml
+
+Sitemap: https://nabili-air.be/sitemap.xml
